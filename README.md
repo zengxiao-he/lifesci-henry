@@ -1,38 +1,42 @@
-# AI for Life Sciences · Group 3
+# AI for Life Sciences - Group 3
 
-Generation AI 北大斯坦福中心 AI 创客计划 · AI for Life Sciences 方向 · Group 3（导师：Henry 贺老师）
+Generation AI（北大斯坦福中心 AI 创客计划）AI for Life Sciences 方向，Group 3 课程资料。
 
-这里是我们组的课程资料仓库：讲义、Lab 分步指南、作业模板都会按周更新在这里。
+Mentor: Henry（贺老师）
 
-## 怎么下载
+课件、Lab 指南和作业模板每周会更新到这里。
 
-- **不会用 Git**：点页面上绿色的 **Code** 按钮 → **Download ZIP**，解压即可。
-- **会用 Git**：`git clone https://github.com/zengxiao-he/lifesci-henry.git`
-- 打不开 GitHub：先开 VPN；还不行请找助教 Allen。
+## How to download
 
-## 每周节奏
+点页面右上方绿色的 `Code` 按钮，选 `Download ZIP`，解压就行。
 
-| 时间 | 内容 |
-|---|---|
-| 周五 Lecture | 每周一个通用技能，用到你自己的项目上 |
-| 周六 Lab | 按本仓库的分步指南动手实践 |
-| 1v1 Office Hour | 带着具体问题来 |
+会用 git 的话也可以直接 clone：
 
-从第 3 周开始，每节课前 30 分钟是作业展示和互评：一个优点、一个问题、一条可执行的建议。
+```
+git clone https://github.com/zengxiao-he/lifesci-henry.git
+```
 
-## 两个难度
+GitHub 打不开的话先开 VPN，还不行就找助教 Allen。
 
-- **基础组**：做出一个能运行、能演示的 AI 产品
-- **进阶组**：产品 + 一篇 2,500–3,500 词的英文研究论文
-- 第 4 周期中汇报时确定
+## Weekly schedule
 
-## 目录
+- Fri: Lecture
+- Sat: Lab
+- 1v1 OH: 每周一次，带着问题来
 
-- [Week 2 · Lecture：AI 应用是怎么做出来的](week02/lecture.md)
-- [Week 2 · Lab：把工具跑起来](week02/lab/README.md)
-- [作业模板：一页纸项目说明](templates/project-one-pager.md)
+从 Week 3 开始，每节课前 30 分钟是作业展示和互评。
 
-## 规矩
+## Materials
 
-- 涉及健康、心理的项目：**不用真实患者数据**，问卷匿名、自愿，产品是原型，不是诊断工具。
-- **API Key 不要发给别人，不要上传到 GitHub。**
+### Week 2
+
+- Lecture: [slides](week02/week02-lecture-slides.pdf) / [notes](week02/lecture.md)
+- Lab: [slides](week02/lab/week02-lab-slides.pdf) / [guide](week02/lab/README.md) / [hello.py](week02/lab/hello.py)
+
+## Homework
+
+Week 2 作业：用 [这个模板](templates/project-one-pager.md) 写一页纸项目说明，放进你自己仓库的 README 里，下周五课前交。
+
+## Questions
+
+有问题发群里，或者 OH 的时候来问。
