@@ -16,7 +16,7 @@ Mentor: Henry（贺老师）
 git clone https://github.com/zengxiao-he/lifesci-henry.git
 ```
 
-GitHub 打不开的话先开 VPN，还不行就找助教 Allen。
+GitHub 打不开的话先开 VPN，还不行就在群里问。
 
 ## Weekly schedule
 
