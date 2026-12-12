@@ -33,9 +33,21 @@ GitHub 打不开的话先开 VPN，还不行就在群里问。
 - Lecture: [slides](week02/week02-lecture-slides.pdf) / [notes](week02/lecture.md)
 - Lab: [slides](week02/lab/week02-lab-slides.pdf) / [guide](week02/lab/README.md) / [hello.py](week02/lab/hello.py)
 
+### Week 3
+
+- Lecture: [slides](week03/week03-lecture-slides.pdf)
+
 ## Homework
 
-Week 2 作业：用 [这个模板](templates/project-one-pager.md) 写一页纸项目说明，放进你自己仓库的 README 里，下周五课前交。
+Week 3 作业：Proposal v1，用 [这个模板](templates/proposal-v1.md)，写进你自己仓库的 README 里。
+
+- 用 5W 把项目写具体
+- 至少 5 篇真实论文（自己核对过）
+- 写清楚你最先做的第一个功能
+
+下周六（Week 4 Lab）期中汇报，每人讲题目、文献和一个能跑的功能。
+
+Week 2 作业：[一页纸项目说明](templates/project-one-pager.md)
 
 ## Questions
 
