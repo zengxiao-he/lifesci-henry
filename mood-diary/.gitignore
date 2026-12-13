@@ -1,0 +1,6 @@
+.venv/
+moods.sqlite3*
+__pycache__/
+.streamlit/secrets.toml
+.env
+.DS_Store
