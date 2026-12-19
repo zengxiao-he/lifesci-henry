@@ -36,8 +36,20 @@ GitHub 打不开的话先开 VPN，还不行就在群里问。
 ### Week 3
 
 - Lecture: [slides](week03/week03-lecture-slides.pdf)
+- Lab: [slides](week03/lab/week03-lab-slides.pdf)
+
+### Week 4
+
+- Lecture: [slides](week04/week04-lecture-slides.pdf)
 
 ## Homework
+
+Week 4：明天（周六 Lab）期中汇报，每人 5-8 分钟
+
+- 问题：用 5W 讲清楚
+- 文献：3-5 篇
+- 演示：网页 + 一次 AI 回答（API 没接好可以先在 ChatGPT / DeepSeek 里演示 prompt），提前截图备用
+- 计划：接下来做什么，基础组还是进阶组
 
 Week 3 作业：Proposal v1，用 [这个模板](templates/proposal-v1.md)，写进你自己仓库的 README 里。
 
