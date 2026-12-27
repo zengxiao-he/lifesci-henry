@@ -26,6 +26,16 @@ GitHub 打不开的话先开 VPN，还不行就在群里问。
 
 从 Week 3 开始，每节课前 30 分钟是作业展示和互评。
 
+## Timeline
+
+后面三周每周要做完的事：
+
+| | 所有人 | 进阶组再加 |
+|---|---|---|
+| Week 6 | 产品主要功能做完，用测试题再改两版 | 写完引言、文献和方法，开始做实验 |
+| Week 7 | 找 3-5 个人试用，按反馈修改 | 实验做完，画出结果的图或表 |
+| Week 8 | 期末 PPT 和现场演示 | 论文写完，改好英文 |
+
 ## Materials
 
 ### Week 2
@@ -42,9 +52,20 @@ GitHub 打不开的话先开 VPN，还不行就在群里问。
 
 - Lecture: [slides](week04/week04-lecture-slides.pdf)
 
+### Week 5
+
+- Lecture: [slides](week05/week05-lecture-slides.pdf)
+- Lab: [slides](week05/lab/week05-lab-slides.pdf)
+
 ## Homework
 
-Week 4：明天（周六 Lab）期中汇报，每人 5-8 分钟
+Week 5 作业（Week 6 上课前）：
+
+- API 能稳定跑起来，代码上传到自己的 GitHub
+- 上传后检查一遍，仓库里不能有 `.env`
+- 想好 3-5 个可以帮你试用产品的人，不用提交
+
+Week 4：周六 Lab 期中汇报，每人 5-8 分钟
 
 - 问题：用 5W 讲清楚
 - 文献：3-5 篇
