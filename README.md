@@ -57,7 +57,21 @@ GitHub 打不开的话先开 VPN，还不行就在群里问。
 - Lecture: [slides](week05/week05-lecture-slides.pdf)
 - Lab: [slides](week05/lab/week05-lab-slides.pdf)
 
+### Week 6
+
+- Lecture: [slides](week06/week06-lecture-slides.pdf)
+- [用户试用脚本](templates/user-test-script.md)
+- [论文结构](templates/paper-outline.md)（进阶组）
+
 ## Homework
+
+Week 6 Lab 前（周六）：
+
+- 首页改好，网页能稳定跑起来
+- 写好试用脚本，一个任务，三个问题，用 [这个模板](templates/user-test-script.md)
+- 进阶组写好引言的四句话，参考 [论文结构](templates/paper-outline.md)
+
+Lab 上大家互相当用户，完整试用一遍。
 
 Week 5 作业（Week 6 上课前）：
 
